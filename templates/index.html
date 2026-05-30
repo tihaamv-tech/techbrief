@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>TechBrief - Daily Tech News</title>
+        <link rel="stylesheet" href="static/style.css">
+    </head>
+    <body>
+
+        <h1>📰 Today's Tech News</h1>
+
+        {% for article in article %}
+        <div class="card">
+            <h2>{{ article.title }}</h2>
+            <p>{{ article.summary }}</p>
+            <a href="{{ article.link }}">Read More</a>
+            <hr>
+        </div>
+        {% endfor %}
+
+    </body>
+</html>

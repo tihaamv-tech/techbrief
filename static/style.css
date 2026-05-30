@@ -1,0 +1,70 @@
+/* Import soft modern font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Overall page */
+body {
+    background-color: #f3f4ff;
+    color: #2d3748;
+    font-family: 'Poppins', sans-serif;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* Main heading */
+h1 {
+    text-align: center;
+    font-size: 42px;
+    color: #7c5cff;
+    padding-bottom: 12px;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #d7ccff;
+    font-weight: 600;
+}
+
+/* Each news card */
+.card {
+    background-color: #ffffff;
+    border-left: 6px solid #b8a8ff;
+    padding: 22px;
+    margin: 24px 0;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+}
+
+/* News title */
+.card h2 {
+    color: #2b2b40;
+    font-size: 24px;
+    margin-bottom: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+/* News summary */
+.card p {
+    color: #5f6475;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+/* Read more link */
+.card a {
+    color: #7c83fd;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+/* Link hover */
+.card a:hover {
+    color: #5b5fef;
+}
